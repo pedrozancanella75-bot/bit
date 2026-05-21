@@ -1,38 +1,47 @@
-<html>
-<head>
-<title>Site Zan</title>
- <style>
-
-body{
-text-align:center;
-background-color: aquamarine;
-font-family: Arial;
-}
-
-button{
-padding: 10px;
-}
-
-</style>
-
-<script>
-
-function clicar(){
-alert("Você clicou");
-}
-
-</script>
-
-</head>
-
-<body>
-<h1>Meu Site</h1>
-
-<p>Aprendendo HTML, CSS e JavaScript.</p>
-
-<br><br>
-
-<button onclick="clicar()">Clique aqui</button>
-
-</body>
-</html>
+export default function Site() {
+    return (
+      <div className="min-h-screen bg-black text-white">
+        <section className="min-h-screen flex flex-col justify-center items-center text-center p-8 bg-gradient-to-b from-purple-900 to-black">
+          <h1 className="text-6xl font-bold mb-4">Zan Universe</h1>
+          <p className="text-xl max-w-2xl text-gray-300">
+            Um site moderno focado em RPG, ação e tecnologia. Explore projetos,
+            aventuras e um visual digno de um personagem lendário.
+          </p>
+          <button className="mt-8 px-8 py-4 bg-purple-600 rounded-2xl hover:scale-105 transition shadow-2xl">
+            Entrar na Jornada
+          </button>
+        </section>
+  
+        <section className="grid md:grid-cols-3 gap-6 p-8">
+          <div className="bg-zinc-900 rounded-3xl p-6 shadow-xl">
+            <h2 className="text-2xl font-bold">🎮 RPG</h2>
+            <p className="text-gray-400 mt-3">
+              Aventuras, builds, personagens e mundos épicos.
+            </p>
+          </div>
+  
+          <div className="bg-zinc-900 rounded-3xl p-6 shadow-xl">
+            <h2 className="text-2xl font-bold">⚔️ Ação</h2>
+            <p className="text-gray-400 mt-3">
+              Jogos intensos e experiências cheias de adrenalina.
+            </p>
+          </div>
+  
+          <div className="bg-zinc-900 rounded-3xl p-6 shadow-xl">
+            <h2 className="text-2xl font-bold">💻 Programação</h2>
+            <p className="text-gray-400 mt-3">
+              Aprendendo e criando projetos cada vez mais avançados.
+            </p>
+          </div>
+        </section>
+  
+        <section className="p-10 text-center">
+          <h2 className="text-4xl font-bold mb-4">Seu próximo nível começa aqui</h2>
+          <p className="text-gray-400">
+            Design moderno, visual gamer e pronto para personalizar.
+          </p>
+        </section>
+      </div>
+    )
+  }
+  
